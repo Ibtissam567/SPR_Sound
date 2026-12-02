@@ -1,0 +1,7 @@
+# PRDA SPRSound - Ibtissam EDDADSI
+# Sur Colab : torch / torchvision / torchaudio sont deja installes (versions GPU).
+torch>=2.1
+torchvision>=0.16
+torchaudio>=2.1
+transformers>=4.36
+numpy>=1.24

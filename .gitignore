@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+# donnees SPRSound (a telecharger depuis le depot officiel)
+donnees/BioCAS2022/
+donnees/etude*/
+donnees/resultats_2022/
+*.wav
+*.pt
+*.pth
+*.zip
